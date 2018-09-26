@@ -1,4 +1,4 @@
-Welcome to the Eventify's wiki!
+🎉 Welcome to the Eventify's wiki! 🎉
 
 Eventify is an app designed to find publicly hosted and community events within your area. Anything from concerts and festivals to pop up stores and markets and even garage sales and community gardening events. 
 

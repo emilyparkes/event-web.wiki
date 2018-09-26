@@ -1,4 +1,3 @@
-# Design
 [Design Inspiration]()
 Coming soon... -> Inspiration was drawn from ... for this look
 

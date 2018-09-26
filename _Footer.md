@@ -1,0 +1,1 @@
+Thanks for checking out Eventify's wiki! 
